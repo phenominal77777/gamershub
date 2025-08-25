@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+
+*{
+  margin: 0%;
+  padding: 0%;
+}
+@font-face {
+  font-family: 'MedievalTimes';
+  src: url('./assets/medievaltimes.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+#root{
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: 'MedievalTimes', serif;
+}
